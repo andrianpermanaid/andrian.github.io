@@ -1,4 +1,4 @@
-# Personal Website Template
+# Personal Website Template as Andrian
 
 A minimal, ready-to-use personal website template powered by [Jekyll](https://jekyllrb.com/) and [Beautiful Jekyll](https://beautifuljekyll.com/).
 
